@@ -1,0 +1,40 @@
+{
+  "scope": "M4 bin: Validation only; no Test, no fitting",
+  "model_sha256": "1a6c6a587cd9931cf09fb5968c0d008038fc4961e23387204fa66987d5d68ab6",
+  "window_count": 24600,
+  "mean_absolute_score_error": 0.0,
+  "max_absolute_score_error": 0.0,
+  "label_mismatches": 0,
+  "matching_labels": 24600,
+  "sklearn_confusion": {
+    "tn": 23630,
+    "fp": 243,
+    "fn": 36,
+    "tp": 691
+  },
+  "bin_confusion": {
+    "tn": 23630,
+    "fp": 243,
+    "fn": 36,
+    "tp": 691
+  },
+  "windows_within_0_01_of_threshold": 18,
+  "mismatches_within_0_01_of_threshold": 0,
+  "old_M4_1_failures": [
+    {
+      "window_index": 3123,
+      "python_score": 0.3224545942621212,
+      "bin_score": 0.3224545942621212,
+      "same_label": true
+    },
+    {
+      "window_index": 12151,
+      "python_score": 0.3237753349317168,
+      "bin_score": 0.3237753349317168,
+      "same_label": true
+    }
+  ],
+  "first_mismatch_indices": [],
+  "pass_on_validation": true,
+  "note": "PASS tren Validation khong bao dam 100% moi dau vao hoac tren ESP32."
+}
